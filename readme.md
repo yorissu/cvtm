@@ -141,7 +141,7 @@ This section provides instructions to work on the project locally.
 ### Cloning the project
 Follow these steps to clone the project:
 ```sh
-git clone https://gitlab.com/yorissu.git <project-root>
+git clone https://github.com/yorissu/cvtm.git <project-root>
 cd <project-root>
 ```
 
