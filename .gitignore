@@ -1,0 +1,87 @@
+
+# 
+# @file .gitignore
+# 
+# @copyright This file is a part of the "cvtm" project and is distributed, and
+# licensed under "MIT" license.
+# 
+# @author yorissu
+# 
+# @date 2024-10-17
+# 
+
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.bin
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+*.ihex
+*.srec
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+# Custom, project-related ignores
+build
+build.bin
+build.bin.old
+bin*
+
+# Visual Studio Code Counter
+.VSCodeCounter
+
+# Visual Studio Code local configs
+.vscode/*
+!.vscode/*.code-snippets
+!.vscode/settings.json

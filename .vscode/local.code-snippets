@@ -1,0 +1,127 @@
+
+{
+	"c-file-banner": {
+		"prefix": "c-file-banner",
+		"description": "c file banner snippet",
+		"body": [
+			"",
+			"/**",
+			" * @file $TM_FILENAME",
+			" * ",
+			" * @copyright This file is a part of the \"cvtm\" project and is distributed, and",
+			" * licensed under \"MIT\" license.",
+			" * ",
+			" * @author $author_name",
+			" * ",
+			" * @date $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			" */",
+			""
+		]
+	},
+	"py-file-banner": {
+		"prefix": "py-file-banner",
+		"description": "python file banner snippet",
+		"body": [
+			"",
+			"# ",
+			"# @file $TM_FILENAME",
+			"# ",
+			"# @copyright This file is a part of the \"cvtm\" project and is distributed, and",
+			"# licensed under \"MIT\" license.",
+			"# ",
+			"# @author $author_name",
+			"# ",
+			"# @date $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			"# ",
+			""
+		]
+	},
+	"sh-file-banner": {
+		"prefix": "sh-file-banner",
+		"description": "shell file banner snippet",
+		"body": [
+			"",
+			"# ",
+			"# @file $TM_FILENAME",
+			"# ",
+			"# @copyright This file is a part of the \"cvtm\" project and is distributed, and",
+			"# licensed under \"MIT\" license.",
+			"# ",
+			"# @author $author_name",
+			"# ",
+			"# @date $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			"# ",
+			""
+		]
+	},
+	"md-file-banner": {
+		"prefix": "md-file-banner",
+		"description": "shell file banner snippet",
+		"body": [
+			"",
+			"<!--",
+			"  @file $TM_FILENAME",
+			"  ",
+			"  @copyright This file is a part of the \"cvtm\" project and is distributed, and",
+			"  licensed under \"MIT\" license.",
+			"  ",
+			"  @author $author_name",
+			"  ",
+			"  @date $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			"-->",
+			""
+		]
+	},
+	"header-sections": {
+		"prefix": "header-sections",
+		"description": "c header sections snippet",
+		"body": [
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// includes",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// types and macros",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// functions declarations",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// safety checks",
+			""
+		]
+	},
+	"source-sections": {
+		"prefix": "source-sections",
+		"description": "c source sections snippet",
+		"body": [
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// includes",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// types and macros",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// variables",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// functions declarations",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// functions definitions",
+			"",
+			"",
+			"// ----------------------------------------------------------------------------",
+			"// safety checks",
+			""
+		]
+	}
+}
